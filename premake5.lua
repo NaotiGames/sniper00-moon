@@ -206,8 +206,6 @@ newaction {
 workspace "Server"
     -- Define available configurations
     configurations { "debug", "release" }
-    -- Common flags for all projects
-    flags{"NoPCH","RelativeLinks"}
     -- C++ standard
     cppdialect "C++23"
     -- Output location for generated project files (e.g., .sln, Makefile)
